@@ -1,6 +1,6 @@
-// Public read-only data. No database credential or tracking-site call belongs here.
+// Public read-only catalog snapshots. No tracking-source requests or credentials.
 export class SnapshotCatalog {
- constructor(baseURL=new URL('.',location.href),fetcher=fetch){this.baseURL=baseURL;this.fetcher=fetcher;this.cache=new Map();this.manifest=null}
+ constructor(baseURL=new URL('.',location.href),fetcher=(...args)=>fetch(...args)){this.baseURL=baseURL;this.fetcher=fetcher;this.cache=new Map();this.manifest=null}
  async read(file,expectedHash){if(!/^catalog-[a-zA-Z0-9_.-]+\.json$/.test(file)||file.includes('..'))throw Error('数据文件路径无效');const response=await this.fetcher(new URL(file,this.baseURL),{cache:file==='catalog-manifest.json'?'no-cache':'force-cache'});if(!response.ok)throw Error('历史数据暂时无法读取（HTTP '+response.status+'）');const raw=await response.text();if(expectedHash){const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))].map(v=>v.toString(16).padStart(2,'0')).join('');if(h!==expectedHash)throw Error('数据版本校验失败，请稍后刷新')}return JSON.parse(raw)}
  async init(){if(!this.manifest){const m=await this.read('catalog-manifest.json');if(m.schemaVersion!==1||!Array.isArray(m.indexFiles)||!Array.isArray(m.chunks))throw Error('不支持的数据版本');this.manifest=m}return this.manifest}
  cached(file,h){if(!this.cache.has(file))this.cache.set(file,this.read(file,h).catch(e=>{this.cache.delete(file);throw e}));return this.cache.get(file)}

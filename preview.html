@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="全球手游新品雷达布局预览，使用既有历史数据，巡检已暂停。"><title>全球手游新品雷达 · 布局预览</title>
+<meta name="description" content="全球手游新品雷达，读取已保存的历史数据，浏览与搜索不访问追踪网站。"><title>全球手游新品雷达</title>
 <style>
 :root{--bg:#f5f7fb;--ink:#19253c;--muted:#627089;--line:#e3e8f0;--blue:#245bd7;--pale:#edf3ff;--radius:18px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button{cursor:pointer}a{color:var(--blue)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8fb0fb;outline-offset:3px}button:disabled{cursor:default}.top{background:#fff;border-bottom:1px solid var(--line)}.top-inner{max-width:1200px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px}.brand{display:flex;align-items:center;gap:11px;font-weight:750;font-size:19px;letter-spacing:.03em}.brand-mark{width:34px;height:34px;border-radius:11px;background:var(--blue);display:grid;place-items:center;color:white}.top-right{display:flex;gap:18px;align-items:center;font-size:14px}.top-right a{text-decoration:none;color:var(--muted)}.paused{color:#8a600f;background:#fff6df;border:1px solid #f0dfb7;border-radius:999px;padding:5px 12px;white-space:nowrap}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#b98019;margin-right:7px}.container{max-width:1200px;margin:0 auto;padding:34px 24px 48px}h1{font-size:34px;letter-spacing:-.025em;line-height:1.3;margin:0 0 9px}h2,h3,p{margin-top:0}.hero{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin-bottom:24px}.hero p{color:var(--muted);margin:0;font-size:15px}.eyebrow{font-size:13px;font-weight:650;color:var(--blue);letter-spacing:.11em;margin-bottom:8px}.version{text-align:right;color:var(--muted);font-size:14px;padding-top:5px}.version strong{display:block;color:var(--ink);font-weight:600}.notice{display:flex;gap:13px;align-items:flex-start;padding:14px 18px;background:#edf3ff;border:1px solid #dce7fc;border-radius:12px;font-size:14px;color:#425a83;margin-bottom:22px}.notice b{color:#254c92}.notice-icon{font-size:18px;color:var(--blue);font-weight:700}.filters{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:23px;margin-bottom:28px;box-shadow:0 3px 14px #253c6511}.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.row+.row{border-top:1px solid #edf0f5;margin-top:18px;padding-top:18px}.field-label{font-size:14px;font-weight:650;color:#4e5d75;flex-shrink:0;width:62px}.segmented{display:flex;gap:6px;flex-wrap:wrap}.quick{border:1px solid transparent;background:#f4f6fa;color:#53617a;padding:8px 17px;border-radius:9px;font-size:14px}.quick.active{background:var(--pale);border-color:#ccdbfb;color:var(--blue);font-weight:650}.range-label{margin-left:auto;color:var(--muted);font-size:14px;white-space:nowrap}.custom-range{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:14px;padding-left:76px}.custom-range[hidden]{display:none}input[type=date]{border:1px solid #ccd5e3;border-radius:8px;padding:8px 10px;color:var(--ink);background:white;min-width:160px}.solid{background:var(--blue);border:1px solid var(--blue);color:white;border-radius:8px;padding:8px 17px;font-size:14px}.error{font-size:14px;color:#b62f36;flex-basis:100%;margin:0}.country-wrap{position:relative}.control,.select{border:1px solid #dbe2ed;border-radius:9px;background:white;color:#35445d;padding:9px 12px;font-size:14px;min-height:42px}.control{display:flex;align-items:center;gap:22px;min-width:166px;justify-content:space-between}.chevron{width:7px;height:7px;border-right:1.6px solid #738199;border-bottom:1.6px solid #738199;transform:rotate(45deg);margin:0 3px 4px 4px}.select{appearance:none;padding-right:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23738199' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}.country-menu{position:absolute;z-index:12;left:0;top:50px;width:310px;border:1px solid var(--line);border-radius:13px;padding:17px;background:white;box-shadow:0 15px 50px #20355824}.country-menu[hidden]{display:none}.menu-heading{display:flex;justify-content:space-between;align-items:center;font-size:14px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:11px}.menu-heading button{font-size:14px;background:none;border:0;color:var(--blue);padding:0}.country-options{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.country-options label{display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer}.country-options input{accent-color:var(--blue);width:16px;height:16px}.menu-help{color:var(--muted);font-size:13px;line-height:1.6;margin:12px 0 0}.search-form{margin-left:auto;min-width:245px;flex:1;max-width:350px;display:flex;gap:8px}.search-submit{white-space:nowrap}.search{margin:0;min-width:0;flex:1;width:100%;border:1px solid #dbe2ed;border-radius:9px;padding:9px 12px;font-size:14px;background:#fbfcfe}.reset{background:none;border:0;color:var(--muted);font-size:14px;padding:6px 2px}.selected-country{font-size:13px;background:#f2f5fa;color:#58677e;border-radius:6px;padding:3px 8px}.selected-countries{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;padding-left:76px}.selected-countries:empty{display:none}.results-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.results-title{display:flex;align-items:baseline;gap:10px}.results-title h2{font-size:22px;line-height:1.4;margin:0}.count{color:var(--muted);font-size:14px}.puzzle-first{display:flex;align-items:center;gap:7px;font-size:14px;color:#52617a;white-space:nowrap}.puzzle-first input{accent-color:var(--blue);width:16px;height:16px}.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-bottom:23px;overflow:auto}.tab{border:0;border-bottom:2px solid transparent;padding:0 0 11px;background:none;color:var(--muted);font-size:14px;white-space:nowrap}.tab[aria-selected=true]{border-color:var(--blue);color:var(--blue);font-weight:650}.tab span{padding:1px 6px;margin-left:5px;border-radius:5px;font-size:13px;background:#eaf0f9;color:#66768d}.tab[aria-selected=true] span{background:#dfebff;color:var(--blue)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.card{background:white;border:1px solid #e0e6ef;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 18px #253c6507;transition:transform .18s,box-shadow .18s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #253c6512}.art{height:306px;background:#f0f3f8;position:relative;padding:17px;display:grid;place-items:center;border-bottom:1px solid #e9edf4}.art img{width:100%;height:100%;max-height:272px;object-fit:contain;border-radius:9px;display:block}.art .image-open{border:0;background:none;width:100%;height:100%;padding:0;display:grid;place-items:center}.image-hint{position:absolute;right:11px;bottom:10px;background:#ffffffe8;border-radius:6px;padding:2px 7px;color:#65738a;font-size:12px;pointer-events:none}.image-fallback{color:var(--muted);padding:30px;text-align:center;font-size:14px}.image-fallback[hidden]{display:none}.card-body{padding:20px;display:flex;flex:1;flex-direction:column}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:11px}.tag{font-size:12px;padding:2px 8px;border-radius:5px;color:#3664b5;background:#edf3ff;font-weight:550}.tag.country{color:#68758b;background:#f1f4f8}.tag.expansion{color:#95671a;background:#fff4da}.tag.pending{color:#7c5c95;background:#f3edf9}.tag.late{color:#66754b;background:#f0f5e7}.card h3{font-size:19px;line-height:1.4;margin:0 0 7px;letter-spacing:-.015em}.meta{font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:12px}.card-desc{font-size:15px;line-height:1.75;color:#4f5e75;margin-bottom:18px;flex:1}.card-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}.download{text-decoration:none;background:var(--blue);color:white;padding:9px 16px;border-radius:9px;font-size:14px;font-weight:600}.download:hover{background:#194ec7}.evidence{border:0;background:none;color:#75839a;font-size:13px;padding:7px 0}.card-note{font-size:13px;color:#6c7890;border-top:1px solid var(--line);margin:13px 0 0;padding-top:10px}.card-note[hidden]{display:none}.empty{background:white;border:1px dashed #d6dfed;border-radius:16px;text-align:center;padding:48px 22px}.empty[hidden]{display:none}.empty-icon{width:50px;height:50px;background:#edf2fc;color:var(--blue);border-radius:15px;margin:0 auto 15px;display:grid;place-items:center}.empty h3{font-size:20px;margin:0 0 8px}.empty p{color:var(--muted);font-size:15px;max-width:570px;margin:0 auto 19px}.empty button{border:1px solid #d5e1f8;color:var(--blue);background:#f5f8ff;padding:9px 17px;border-radius:8px;font-size:14px}.footnote{font-size:13px;color:#7a879b;margin:19px 0 0}.coverage{background:white;border:1px solid var(--line);border-radius:var(--radius);margin-top:34px;padding:21px 23px}.coverage summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;gap:15px}.coverage summary::-webkit-details-marker{display:none}.coverage summary b{font-size:16px}.coverage summary span{font-size:14px;color:var(--muted)}.coverage p{font-size:14px;color:var(--muted);margin:15px 0}.coverage-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.coverage-item{background:#f6f8fc;border-radius:9px;padding:11px}.coverage-item strong{font-size:14px;font-weight:600}.coverage-item span{display:block;color:#79859a;font-size:13px}.coverage details{margin-top:15px}footer{font-size:13px;color:#7a879b;text-align:center;padding:26px 0 0}dialog{border:0;padding:0;border-radius:16px;max-width:min(92vw,930px);max-height:92vh;background:#f5f7fb;box-shadow:0 30px 90px #14274650}dialog::backdrop{background:#14223bbf}.dialog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:14px 18px;background:white;font-size:15px}.dialog-top button{border:1px solid var(--line);border-radius:7px;background:white;padding:5px 11px;font-size:14px}.dialog-image{display:block;max-width:88vw;max-height:78vh;object-fit:contain;margin:auto;padding:18px}
 @media(min-width:1500px){.container,.top-inner{max-width:1280px}.art{height:325px}.art img{max-height:291px}}
@@ -14,321 +14,27 @@
 <body>
 <header class="top"><div class="top-inner"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="white" stroke-width="1.5" opacity=".6"/><circle cx="12" cy="12" r="4" stroke="white" stroke-width="1.5"/><path d="M12 12 18 6" stroke="white" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="1.5" fill="white"/></svg></span>新品雷达</div><div class="top-right"><a href="#coverage">厂商覆盖</a><span class="paused"><span class="dot"></span>巡检已暂停</span></div></div></header>
 <main class="container">
-<div class="hero"><div><div class="eyebrow">GLOBAL MOBILE GAMES</div><h1>全球手游新品</h1><p>按发布时间发现新游戏，关注值得研究的玩法。</p></div><div class="version"><strong>布局预览 · V2</strong>演示日期：2026年12月12日</div></div>
-<div class="notice"><span class="notice-icon" aria-hidden="true">i</span><div><b>当前为布局预览，使用已有历史记录。</b>新增国家尚未开展新品巡检；等待布局确认后恢复拉取，本页没有获取新产品数据。</div></div>
+<div class="hero"><div><div class="eyebrow">GLOBAL MOBILE GAMES</div><h1>全球手游新品</h1><p>按发布时间发现新游戏，关注值得研究的玩法。</p></div><div class="version"><strong>历史数据版 · V3</strong>历史迁移：2026年12月12日</div></div>
+<div class="notice"><span class="notice-icon" aria-hidden="true">i</span><div><b>已保存的历史数据，可直接浏览与搜索。</b>新增国家尚未开展新品巡检；本次仅迁移旧数据，尚未恢复新品拉取，本页读取服务器保存的数据副本，浏览和搜索不会访问AppMagic。</div></div>
 <section class="filters" aria-label="产品筛选">
 <div class="row"><span class="field-label">发布时间</span><div class="segmented" aria-label="日期快捷选项"><button class="quick active" data-range="1" aria-pressed="true">昨日</button><button class="quick" data-range="7" aria-pressed="false">近七日</button><button class="quick" data-range="30" aria-pressed="false">近30天</button><button class="quick" data-range="custom" aria-pressed="false">自定义</button></div><span class="range-label" id="range-label"></span></div>
 <div class="custom-range" id="custom-range" hidden><input type="date" id="date-from" aria-label="开始日期"><span>至</span><input type="date" id="date-to" aria-label="结束日期"><button class="solid" id="apply-range">应用时间段</button><p class="error" id="date-error" role="alert" hidden></p></div>
 <div class="row"><span class="field-label">筛选范围</span><div class="country-wrap"><button class="control" id="country-trigger" aria-expanded="false" aria-controls="country-menu"><span id="country-label">全部国家</span><span class="chevron" aria-hidden="true"></span></button><div class="country-menu" id="country-menu" hidden><div class="menu-heading"><b>厂商国家 / 研发关联地</b><button id="country-clear">重置为全部</button></div><div class="country-options" id="country-options"></div><p class="menu-help">支持多选；同一游戏有多个国家关联时，仅展示一次。</p></div></div><select class="select" id="genre" aria-label="玩法品类"><option value="">全部品类</option><option>Puzzle</option><option>射击</option><option>Roguelike</option><option>卡牌</option><option>经营</option><option>驾驶</option></select><select class="select" id="platform" aria-label="游戏平台"><option value="">全部平台</option><option>iOS</option><option>Android</option></select><form class="search-form" id="search-form" role="search"><input type="search" class="search" id="search" placeholder="搜索游戏或厂商" aria-label="搜索游戏或厂商"><button class="solid search-submit" type="submit">搜索</button></form><button class="reset" id="reset">重置筛选</button></div>
 <div class="selected-countries" id="selected-countries"></div>
 </section>
-<section aria-label="产品列表"><div class="results-heading"><div class="results-title"><h2 id="results-title">昨日发布</h2><span class="count" id="result-count" role="status" aria-live="polite"></span></div><label class="puzzle-first"><input type="checkbox" id="puzzle-first" checked>Puzzle优先</label></div><div class="tabs" role="tablist" aria-label="产品事件"><button class="tab" role="tab" data-tab="all" aria-selected="true">全部<span id="count-all">0</span></button><button class="tab" role="tab" data-tab="new" aria-selected="false">全新游戏<span id="count-new">0</span></button><button class="tab" role="tab" data-tab="expansion" aria-selected="false">平台扩展<span id="count-expansion">0</span></button><button class="tab" role="tab" data-tab="pending" aria-selected="false">待核验<span id="count-pending">0</span></button></div><div class="cards" id="cards"></div><div class="empty" id="empty" hidden><div class="empty-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div><h3 id="empty-title"></h3><p id="empty-description"></p><button id="show-history">查看近七日历史样例</button></div><p class="footnote" id="result-footnote">按首次发布日期筛选，北京时间，包含起止日期。平台扩展按该平台事件日期筛选，并单独标记；不计入全新游戏。</p></section>
-<details class="coverage" id="coverage"><summary><b>监控范围与数据说明</b><span>10个国家 · 362条候选主体记录</span></summary><p>以下为厂商池，不代表当日已检查数量。原33个土耳其主体已有AppMagic解析记录；新增国家仍待逐主体核验。本预览仅使用土耳其关联历史产品。</p><div class="coverage-grid" id="coverage-grid"></div><p><b>确认布局后再恢复：</b>凌晨00:00–06:00（北京时间）分三批弹性巡检，以AppMagic为主要发现来源，按国家串行执行，最后统一出日报。当前三个任务均已暂停。</p><p>注册地、总部与研发地分别核验；跨国团队和同游戏跨平台不重复计数。图片采用既有官方商店截图，失效则显示缺图提示。公开信息尽力巡检，不承诺全量或实时。</p></details>
-<footer>新品雷达 · 布局预览 · 历史数据截至2026年12月12日</footer>
+<section aria-label="产品列表"><div class="results-heading"><div class="results-title"><h2 id="results-title">昨日发布</h2><span class="count" id="result-count" role="status" aria-live="polite"></span></div><label class="puzzle-first"><input type="checkbox" id="puzzle-first" checked>Puzzle优先</label></div><div class="tabs" role="tablist" aria-label="产品事件"><button class="tab" role="tab" data-tab="all" aria-selected="true">全部<span id="count-all">0</span></button><button class="tab" role="tab" data-tab="new" aria-selected="false">全新游戏<span id="count-new">0</span></button><button class="tab" role="tab" data-tab="expansion" aria-selected="false">平台扩展<span id="count-expansion">0</span></button><button class="tab" role="tab" data-tab="pending" aria-selected="false">待核验<span id="count-pending">0</span></button></div><div class="cards" id="cards"></div><div style="text-align:center;margin:22px 0"><button class="solid" id="load-more" hidden>加载更多</button></div><div class="empty" id="empty" hidden><div class="empty-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div><h3 id="empty-title"></h3><p id="empty-description"></p><button id="show-history">查看近七日历史样例</button></div><p class="footnote" id="result-footnote">按首次发布日期筛选，北京时间，包含起止日期。平台扩展按该平台事件日期筛选，并单独标记；不计入全新游戏。</p></section>
+<details class="coverage" id="coverage"><summary><b>监控范围与数据说明</b><span>10个国家 · 362条候选主体记录</span></summary><p>以下为厂商池，不代表当日已检查数量。原33个土耳其主体已有AppMagic解析记录；新增国家仍待逐主体核验。本预览仅使用土耳其关联历史产品。</p><div class="coverage-grid" id="coverage-grid"></div><p><b>采集恢复后：</b>凌晨00:00–06:00（北京时间）分三批弹性巡检，以AppMagic为主要发现来源，按国家串行执行，最后统一出日报。当前三个任务均已暂停。</p><p>注册地、总部与研发地分别核验；跨国团队和同游戏跨平台不重复计数。图片采用既有官方商店截图，失效则显示缺图提示。公开信息尽力巡检，不承诺全量或实时。</p></details>
+<footer>新品雷达 · 历史数据已保存 · 新品采集仍暂停</footer>
 </main>
 <dialog id="image-dialog" aria-label="玩法截图预览"><div class="dialog-top"><b id="dialog-title"></b><button id="close-dialog" autofocus>关闭</button></div><img class="dialog-image" id="dialog-image" alt=""></dialog>
-<script id="product-data" type="application/json">[
-  {
-    "name": "Make It Pair: Solitaire Puzzle",
-    "intro": "拖动同类图片牌或文字牌配对消除，利用备用牌堆和暂存位，在有限步数内清空牌面。",
-    "event": "new",
-    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphYEHBS0EXjok0OwKDpMx2dxl6HHJ54B2I83Uk4e1jpkHAgKXu1-TsAhcWBJwyqbas16rUHfL0W7SY056FRgsDB8xtZxFQ=w526-h296-rw",
-    "alt": "Make It Pair玩法图",
-    "download": "https://play.google.com/store/apps/details?gl=se&hl=en&id=com.unicostudio.makeitpair",
-    "publisher": "Unico Studio",
-    "date": "2026-12-10",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "Android",
-    "genre": "Puzzle",
-    "note": "美国总部、土耳其研发团队；以研发关联归类。",
-    "id": "com.unicostudio.makeitpair"
-  },
-  {
-    "name": "Math Ball: Number Merge Puzzle",
-    "intro": "弹射带算式的小球，运算结果相同即可合并；利用反弹路线，在限定步数内完成目标数字。",
-    "event": "new",
-    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphap7D5aA-zF89AcVWkud3HEKLy_b-oRdNliUOCPjYU3SuaYE3xEOy5DZsuhtRXoZSrfZwrY6G1P4f1meK3gxHePQQ7G9A=w526-h296-rw",
-    "alt": "Math Ball玩法图",
-    "download": "https://play.google.com/store/apps/details?gl=ie&hl=en&id=com.unicostudio.mathball",
-    "publisher": "Unico Studio",
-    "date": "2026-12-09",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "Android",
-    "genre": "Puzzle",
-    "note": "美国总部、土耳其研发团队；以研发关联归类。",
-    "id": "com.unicostudio.mathball"
-  },
-  {
-    "name": "Idle Cargo Co.",
-    "intro": "放置运输经营游戏，升级生产站与运输网络，用列车、飞机和巴士运送货物及乘客。",
-    "event": "pending",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/6d/78/a86d781b-f55e-095f-d9fd-80e80c150768/02_airport.png/230x511bb.webp",
-    "alt": "Idle Cargo Co玩法图",
-    "download": "https://apps.apple.com/us/app/idle-cargo-co/id6815642969",
-    "publisher": "MIGMIG",
-    "date": "2026-12-09",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "经营",
-    "note": "iOS历史日期已记录，其他平台首发仍待核验。",
-    "id": "6815642969"
-  },
-  {
-    "name": "Cube Cube Vacuum!",
-    "intro": "用吸尘器逐块拆解3D像素模型，观察结构变化，并用收集到的方块搭建新模型。",
-    "event": "new",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/90/5f/ab905f78-feca-d5c4-a6f7-849600c0be87/C_U0327alis_U0327ma_yu_U0308zeyi_1_4.png/230x511bb.webp",
-    "alt": "Cube Cube Vacuum玩法图",
-    "download": "https://apps.apple.com/us/app/cube-cube-vacuum/id6829730142",
-    "publisher": "Velo Games",
-    "date": "2026-12-08",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "Puzzle",
-    "id": "6829730142"
-  },
-  {
-    "name": "Pajama Survivors: Roguelike",
-    "intro": "单手操作的幸存者like，利用玩具武器自动攻击，局内升级进化装备并推进章节。",
-    "event": "new",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/58/1d/75581daf-e142-8c13-9367-3514e9902d61/en-US_01.jpg/230x499bb.webp",
-    "alt": "Pajama Survivors玩法图",
-    "download": "https://apps.apple.com/ca/app/pajama-survivors-roguelike/id6844494852",
-    "publisher": "IdleWright / Emrecan Karakas",
-    "date": "2026-12-08",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "Roguelike",
-    "id": "6844494852"
-  },
-  {
-    "name": "Vitrikin: Hero of Clay",
-    "intro": "黏土风卡组构筑Roguelite，通过卡牌出手顺序触发元素连携，在分支路线中战斗和成长。",
-    "event": "new",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/e6/8f/1ce68fd9-e8ac-3282-29bd-292d4bf4c34f/vitrikin-en-iphone-1.png/230x499bb.webp",
-    "alt": "Vitrikin玩法图",
-    "download": "https://apps.apple.com/tr/app/vitrikin-hero-of-clay/id6831519488",
-    "publisher": "Emre Arslan",
-    "date": "2026-12-08",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "卡牌",
-    "id": "6831519488"
-  },
-  {
-    "name": "Flow Break Jam",
-    "intro": "选择同色射手击碎玻璃容器，再用对应颜色的管道排走液体；安排顺序避免水箱溢出。",
-    "event": "new",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/9c/e9/979ce9c5-56ee-0afe-f2a9-b993052d55dc/gm-87-screenshot-1-phone-1206x2622.png/230x511bb.webp",
-    "alt": "Flow Break Jam玩法图",
-    "download": "https://apps.apple.com/tr/app/flow-break-jam/id6829668356",
-    "publisher": "Panteon",
-    "date": "2026-12-07",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "Puzzle",
-    "id": "6829668356"
-  },
-  {
-    "name": "Hatchline: Merge & Sort",
-    "intro": "在多根绳索之间拖动物件，同一根绳上凑齐6个相同物件即可合成进化。",
-    "event": "new",
-    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphaiMEE5O5t7NBj8a8kRtoSj6ord-CqiNPlxpg-BG4JPwZcBfcStZNKf4fFyr15IzBRxIUm4ITknpRjbHcDa_fJUVyi1bQA=w526-h296-rw",
-    "alt": "Hatchline玩法图",
-    "download": "https://play.google.com/store/apps/details?gl=gb&hl=en&id=com.loopgames.dev.potline",
-    "publisher": "Loop Games",
-    "date": "2026-12-06",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "Android",
-    "genre": "Puzzle",
-    "id": "com.loopgames.dev.potline"
-  },
-  {
-    "name": "Kurye Abi",
-    "intro": "扮演伊斯坦布尔摩托快递员，在车流间穿行，取货后抢时送达并控制餐品温度与洒漏。",
-    "event": "new",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/a3/29/1ba329b6-af16-e4ce-8424-1a8c8fdfa158/01_surus.png/643x297bb.webp",
-    "alt": "Kurye Abi玩法图",
-    "download": "https://apps.apple.com/fr/app/kurye-abi/id6842424914",
-    "publisher": "Dijital Pilot",
-    "date": "2026-12-06",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "驾驶",
-    "id": "6842424914"
-  },
-  {
-    "name": "Bug Slayer: Hero Shooter",
-    "intro": "瞄准旋转巨虫的护甲缺口射箭，关间购买、合并箭矢卡，构筑火焰、毒、冰等流派。",
-    "event": "new",
-    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphbj17RMJG-rYmyicpcNlyTA4IXjNiRf_-JZhrIJd78-auNHeiUbBjmm8a89Nw82df_Q635B9cjzHjzOhFkVyoFTStAda8Y=w526-h296-rw",
-    "alt": "Bug Slayer玩法图",
-    "download": "https://play.google.com/store/apps/details?gl=vn&hl=en&id=com.bug.slayer.hero.shooter",
-    "publisher": "Mavis Games",
-    "date": "2026-12-05",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "Android",
-    "genre": "射击",
-    "id": "com.bug.slayer.hero.shooter"
-  },
-  {
-    "name": "Brew Wars: Arena Shooter",
-    "intro": "4v4第三人称在线英雄射击，包含8名英雄、6种模式和多张竞技场，可组合释放终极技能。",
-    "event": "new",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/9b/6c/609b6cdf-1a08-859c-aee1-9e1b843d5078/en_pm_play.jpg/643x297bb.webp",
-    "alt": "Brew Wars玩法图",
-    "download": "https://apps.apple.com/tr/app/brew-wars-arena-shooter/id6773922350",
-    "publisher": "Bink Teknoloji",
-    "date": "2026-12-05",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "射击",
-    "id": "6773922350"
-  },
-  {
-    "name": "Crime Board: Rope Puzzle",
-    "intro": "用红绳连接嫌疑人、地点和物品，逐步排除矛盾并完成指控；Android包此前已存在。",
-    "event": "expansion",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/1d/a4/c51da45d-4c7d-2e1f-f345-883105d82c54/03-accuse.png/230x499bb.webp",
-    "alt": "Crime Board玩法图",
-    "download": "https://apps.apple.com/us/app/crime-board-rope-puzzle/id6825224290",
-    "publisher": "MIGMIG",
-    "date": "2026-12-09",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "Puzzle",
-    "id": "6825224290"
-  },
-  {
-    "name": "Pin Art 3D",
-    "intro": "拉针并规划路径，让彩球穿过机关并填充成3D像素图案；Android版本此前已上架。",
-    "event": "expansion",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/bd/07/edbd0748-56bd-5ad6-6b05-99123cb60284/iphone63-1-pull.png/230x511bb.webp",
-    "alt": "Pin Art 3D玩法图",
-    "download": "https://apps.apple.com/us/app/pin-art-3d/id6832921518",
-    "publisher": "Narcade",
-    "date": "2026-12-08",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "Puzzle",
-    "id": "6832921518"
-  },
-  {
-    "name": "Piclet: Picture Word Puzzle",
-    "intro": "在字母和图片间滑动路径，图片按英文名称参与拼词；Android包此前已存在。",
-    "event": "expansion",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/c7/aa/4ac7aa1b-b49f-224b-a892-842f7a76ade6/02.png/230x511bb.webp",
-    "alt": "Piclet玩法图",
-    "download": "https://apps.apple.com/us/app/piclet-picture-word-puzzle/id6802368298",
-    "publisher": "Unico",
-    "date": "2026-12-07",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "genre": "Puzzle",
-    "note": "美国总部、土耳其研发团队；以研发关联归类。",
-    "id": "6802368298"
-  },
-  {
-    "name": "Angry Birds Smash!",
-    "publisher": "Cypher Games",
-    "date": "2026-12-11",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/64/c4/1064c4f3-c742-f3ec-b696-24dbaf87f7d1/AB_05_iPhone_FaceID_Medium_1170x2532_01.png/230x498bb.webp",
-    "intro": "点击目标把Red、Chuck、Bomb等小鸟直接发射到3D猪塔的薄弱点，利用木材、冰块和TNT的连锁破坏，在有限小鸟数量内拆光建筑。",
-    "download": "https://apps.apple.com/us/app/angry-birds-smash/id6812767063",
-    "id": "6812767063",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "event": "new",
-    "genre": "Puzzle",
-    "note": "历史记录；日期依据：AppMagic Cypher Games厂商列表First Release为2026-12-11；美国区App Store已上线。AppAgg记录2026-12-10 08:00 UTC，可能来自商店时区差异。"
-  },
-  {
-    "name": "Mine Cart Jam",
-    "publisher": "Unico Games Studio",
-    "date": "2026-12-10",
-    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphYqqpp39tiqhF169Y_XiZv3pJeMop2MpYck1nbaSyYA1VJ7eWgtfIHCVE5M5kEzzOwJycwikHqBdjS6yeUeXQNPbghMUQ=w526-h296-rw",
-    "intro": "旋转轨道砖，给装载宝石的矿车接通通往同色车站的路线；关卡加入隧道、单向坡、塌方和钥匙车等机关。",
-    "download": "https://play.google.com/store/apps/details?id=com.unicogames.minecartjam&hl=en&gl=us",
-    "id": "com.unicogames.minecartjam",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "Android",
-    "event": "new",
-    "genre": "Puzzle",
-    "note": "历史记录；日期依据：Google Play About this game显示Released on Dec 10, 2026；AppMagic在12月12日轮询时才显示到厂商列表首位，因此标记首轮补漏。",
-    "late": true
-  },
-  {
-    "name": "Triage: Emergency Room",
-    "publisher": "Saveh Studios / Görkem Başaran",
-    "date": "2026-12-11",
-    "image": "https://play-lh.googleusercontent.com/pcsb/AEecpha2i156hg8H6N9aoMzpC4H6by6P2DcguBhdjGo0XWjPmQ-Jw1TY7Hs1gRgZ7fS1eggGhJC9P19QrGM4WBOEer57a0ehSw=w526-h296-rw",
-    "intro": "急诊分诊叙事模拟：测量生命体征、按规则给病人盖分级章，同时面对插队、贿赂和家庭经济压力，选择会导向不同结局。",
-    "download": "https://apps.apple.com/us/app/triage-emergency-room/id6824647043",
-    "id": "6824647043",
-    "country": "土耳其",
-    "countryTags": [
-      "土耳其"
-    ],
-    "platform": "iOS",
-    "event": "expansion",
-    "genre": "经营",
-    "note": "历史记录；日期依据：iOS于2026-12-11上线；Google Play官方About this game显示Android Released on Nov 24, 2026，因此不计全新游戏。"
-  }
-]</script>
-<script>
+
+<script type="module">
+import {SnapshotCatalog} from "./radar-data.mjs";
 'use strict';
-const DATA=JSON.parse(document.getElementById('product-data').textContent);
+let DATA=[],INDEX=[],visibleLimit=24,renderTurn=0;const catalog=new SnapshotCatalog();
 const COUNTRIES=[['土耳其',126],['中国',36],['越南',33],['以色列',28],['法国',16],['英国',19],['瑞典',18],['芬兰',31],['丹麦',9],['塞浦路斯',46]];
-const AS_OF='2026-12-12';const $=id=>document.getElementById(id);
-const state={range:'1',from:'2026-12-11',to:'2026-12-11',countries:[],genre:'',platform:'',query:'',tab:'all',puzzleFirst:true};
+const AS_OF=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const $=id=>document.getElementById(id);
+const state={range:'1',from:shift(AS_OF,-1),to:shift(AS_OF,-1),countries:[],genre:'',platform:'',query:'',tab:'all',puzzleFirst:true};
 function shift(iso,days){const d=new Date(iso+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+days);return d.toISOString().slice(0,10)}
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function validDate(v){return /^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v+'T12:00:00Z'))&&new Date(v+'T12:00:00Z').toISOString().slice(0,10)===v}
@@ -336,18 +42,24 @@ function urlState(){const p=new URLSearchParams(location.search);if(['1','7','30
 function syncUrl(){const p=new URLSearchParams();p.set('range',state.range);if(state.range==='custom'){p.set('from',state.from);p.set('to',state.to)}if(state.countries.length)p.set('countries',state.countries.join(','));if(state.genre)p.set('genre',state.genre);if(state.platform)p.set('platform',state.platform);if(state.query)p.set('q',state.query);if(state.tab!=='all')p.set('event',state.tab);if(!state.puzzleFirst)p.set('puzzle','0');history.replaceState(null,'',location.pathname+'?'+p.toString()+location.hash)}
 $('country-options').innerHTML=COUNTRIES.map(([c])=>`<label><input type="checkbox" value="${c}">${c}</label>`).join('');
 $('coverage-grid').innerHTML=COUNTRIES.map(([c,n])=>`<div class="coverage-item"><strong>${c} · ${n}条</strong><span>${c==='土耳其'?'含33项既有解析记录':'候选主体，待进一步核验'}</span></div>`).join('');
-function render(){
+function renderLoaded(){
  document.querySelectorAll('[data-range]').forEach(b=>{const a=b.dataset.range===state.range;b.classList.toggle('active',a);b.setAttribute('aria-pressed',a)});$('custom-range').hidden=state.range!=='custom';$('date-from').value=state.from;$('date-to').value=state.to;$('date-from').max=AS_OF;$('date-to').max=AS_OF;$('range-label').textContent=state.query?'全库历史 · 不受日期限制':(state.from===state.to?state.from:state.from+' 至 '+state.to)+' · 北京时间';$('results-title').textContent=state.query?'全库搜索':({'1':'昨日发布','7':'近七日发布','30':'近30天发布',custom:'所选时间段'})[state.range];$('result-footnote').textContent=state.query?'搜索全部已收录历史记录，不受日期限制；国家、品类和平台筛选仍有效。清空关键词并点击搜索，恢复所选日期范围。':'按首次发布日期筛选，北京时间，包含起止日期。平台扩展按该平台事件日期筛选，并单独标记；不计入全新游戏。';$('country-label').textContent=state.countries.length?state.countries.length===1?state.countries[0]:`已选 ${state.countries.length} 个国家`:'全部国家';document.querySelectorAll('#country-options input').forEach(i=>i.checked=state.countries.includes(i.value));$('selected-countries').innerHTML=state.countries.map(c=>`<span class="selected-country">${c}</span>`).join('');$('genre').value=state.genre;$('platform').value=state.platform;$('puzzle-first').checked=state.puzzleFirst;
- const query=state.query.toLocaleLowerCase();const list=DATA.filter(p=>(query||(p.date>=state.from&&p.date<=state.to))&&(!state.countries.length||state.countries.some(c=>p.countryTags.includes(c)))&&(!state.genre||p.genre===state.genre)&&(!state.platform||p.platform===state.platform)&&(!query||(p.name+' '+p.publisher).toLocaleLowerCase().includes(query)));
- ['all','new','expansion','pending'].forEach(t=>$('count-'+t).textContent=t==='all'?list.length:list.filter(p=>p.event===t).length);document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===state.tab));const shown=list.filter(p=>state.tab==='all'||p.event===state.tab).sort((a,b)=>(state.puzzleFirst?Number(b.genre==='Puzzle')-Number(a.genre==='Puzzle'):0)||b.date.localeCompare(a.date)||a.name.localeCompare(b.name));$('result-count').textContent=shown.length+' 条历史样例';$('cards').innerHTML=shown.map(p=>{const i=DATA.indexOf(p);return `<article class="card"><div class="art"><button class="image-open" data-image="${i}" aria-label="放大${esc(p.name)}玩法截图"><img src="${esc(p.image)}" alt="${esc(p.name)}官方玩法截图" loading="lazy" decoding="async"></button><span class="image-hint">点击看大图</span><div class="image-fallback" hidden>未取得可显示的玩法图<br>请查看官方商店截图</div></div><div class="card-body"><div class="tags"><span class="tag">${esc(p.genre)}</span><span class="tag country">${esc(p.country)}</span>${p.event==='expansion'?'<span class="tag expansion">平台扩展 · 非全新</span>':p.event==='pending'?'<span class="tag pending">首发待核验</span>':'<span class="tag">全新游戏</span>'}${p.late?'<span class="tag late">历史补报</span>':''}</div><h3>${esc(p.name)}</h3><div class="meta">${esc(p.publisher)}<br>${p.date} · ${esc(p.platform)}</div><p class="card-desc">${esc(p.intro)}</p><div class="card-footer"><a class="download" href="${esc(p.download)}" target="_blank" rel="noopener noreferrer">${p.platform==='iOS'?'App Store下载':'Google Play下载'}</a><button class="evidence" data-note="${i}" aria-expanded="false">记录说明</button></div><p class="card-note" id="note-${i}" hidden>${esc(p.note||'沿用已有历史记录，本轮未刷新商店或AppMagic数据。')}<br>稳定ID：${esc(p.id)}</p></div></article>`}).join('');
- document.querySelectorAll('.art img').forEach(img=>img.addEventListener('error',()=>{const art=img.closest('.art');art.querySelector('.image-open').hidden=true;art.querySelector('.image-hint').hidden=true;art.querySelector('.image-fallback').hidden=false},{once:true}));$('empty').hidden=shown.length!==0;if(!shown.length){const onlyUncovered=state.countries.length&&!state.countries.includes('土耳其');$('empty-title').textContent=onlyUncovered?'所选国家尚未开展新品巡检':state.query?'全库未找到匹配的历史记录':'所选条件下暂无历史样例';$('empty-description').textContent=onlyUncovered?'这些国家已加入厂商池，产品数据等待布局确认后开始拉取。当前为空不代表这些国家没有新品。':state.query?'已搜索全部已收录历史记录，不受所选日期限制。可检查关键词，或放宽国家、品类和平台条件。':'本页只使用既有历史记录，没有执行新的产品拉取。可切换近七日，或放宽国家、品类和平台条件。'}syncUrl();
+ const list=filterIndex();
+ ['all','new','expansion','pending'].forEach(t=>$('count-'+t).textContent=t==='all'?list.length:list.filter(p=>p.event===t).length);document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===state.tab));const sorted=sortIndex(list.filter(p=>state.tab==='all'||p.event===state.tab));const shown=sorted.slice(0,visibleLimit).map(item=>DATA.find(p=>p.eventId===item.eventId));$('result-count').textContent=sorted.length+' 条历史记录';$('load-more').hidden=sorted.length<=visibleLimit;$('load-more').textContent='加载更多（已显示 '+Math.min(visibleLimit,sorted.length)+' / '+sorted.length+'）';$('cards').innerHTML=shown.map(p=>{const i=DATA.indexOf(p);return `<article class="card"><div class="art"><button class="image-open" data-image="${i}" aria-label="放大${esc(p.name)}玩法截图"><img src="${esc(p.image)}" alt="${esc(p.name)}官方玩法截图" loading="lazy" decoding="async"></button><span class="image-hint">点击看大图</span><div class="image-fallback" hidden>未取得可显示的玩法图<br>请查看官方商店截图</div></div><div class="card-body"><div class="tags"><span class="tag">${esc(p.genre)}</span><span class="tag country">${esc(p.country)}</span>${p.event==='expansion'?'<span class="tag expansion">平台扩展 · 非全新</span>':p.event==='pending'?'<span class="tag pending">首发待核验</span>':'<span class="tag">全新游戏</span>'}${p.late?'<span class="tag late">历史补报</span>':''}</div><h3>${esc(p.name)}</h3><div class="meta">${esc(p.publisher)}<br>${p.date} · ${esc(p.platform)}</div><p class="card-desc">${esc(p.intro)}</p><div class="card-footer"><a class="download" href="${esc(p.download)}" target="_blank" rel="noopener noreferrer">${p.platform==='iOS'?'App Store下载':'Google Play下载'}</a><button class="evidence" data-note="${i}" aria-expanded="false">记录说明</button></div><p class="card-note" id="note-${i}" hidden>${esc(p.note||'沿用已有历史记录，本轮未刷新商店或AppMagic数据。')}<br>稳定ID：${esc(p.id)}</p></div></article>`}).join('');
+ document.querySelectorAll('.art img').forEach(img=>img.addEventListener('error',()=>{const art=img.closest('.art');art.querySelector('.image-open').hidden=true;art.querySelector('.image-hint').hidden=true;art.querySelector('.image-fallback').hidden=false},{once:true}));$('empty').hidden=shown.length!==0;if(!shown.length){const onlyUncovered=state.countries.length&&!state.countries.includes('土耳其');$('empty-title').textContent=onlyUncovered?'所选国家尚未开展新品巡检':state.query?'全库未找到匹配的历史记录':'所选条件下暂无历史样例';$('empty-description').textContent=onlyUncovered?'这些国家已加入厂商池，产品数据等待存储迁移完成后再开展巡检。当前为空不代表这些国家没有新品。':state.query?'已搜索全部已收录历史记录，不受所选日期限制。可检查关键词，或放宽国家、品类和平台条件。':'本页只使用既有历史记录，没有执行新的产品拉取。可切换近七日，或放宽国家、品类和平台条件。'}syncUrl();
 }
+
+function filterIndex(){const query=state.query.toLocaleLowerCase();return INDEX.filter(p=>(query||(p.date>=state.from&&p.date<=state.to))&&(!state.countries.length||state.countries.some(c=>p.countryTags.includes(c)))&&(!state.genre||p.genre===state.genre)&&(!state.platform||p.platform===state.platform)&&(!query||(p.name+' '+p.publisher).toLocaleLowerCase().includes(query)))}
+function sortIndex(list){return list.sort((a,b)=>(state.puzzleFirst?Number(b.genre==='Puzzle')-Number(a.genre==='Puzzle'):0)||b.date.localeCompare(a.date)||a.name.localeCompare(b.name))}
+async function render(more=false){const turn=++renderTurn;if(!more)visibleLimit=24;$('result-count').textContent='正在读取已保存记录…';$('load-more').disabled=true;try{const requestState={query:state.query,from:state.from,to:state.to};const index=await catalog.index(requestState);if(turn!==renderTurn)return;INDEX=index;const selected=sortIndex(filterIndex().filter(p=>state.tab==='all'||p.event===state.tab)).slice(0,visibleLimit);const data=await catalog.details(selected);if(turn!==renderTurn)return;DATA=data;renderLoaded();}catch(error){if(turn!==renderTurn)return;$('cards').innerHTML='';$('empty').hidden=false;$('empty-title').textContent='历史数据暂时无法读取';$('empty-description').textContent=error.message+'。这不代表没有新品，请稍后刷新。';$('result-count').textContent='读取失败';$('load-more').hidden=true;}finally{if(turn===renderTurn)$('load-more').disabled=false}}
+$('load-more').addEventListener('click',()=>{visibleLimit+=24;render(true)});
+
 function setRange(r){state.range=r;if(r!=='custom'){state.from=shift(AS_OF,-Number(r));state.to=shift(AS_OF,-1)}$('date-error').hidden=true;render()}
 function reset(){Object.assign(state,{range:'1',from:shift(AS_OF,-1),to:shift(AS_OF,-1),countries:[],genre:'',platform:'',query:'',tab:'all',puzzleFirst:true});$('date-error').hidden=true;$('search').value='';render()}
 function closeCountry(){$('country-menu').hidden=true;$('country-trigger').setAttribute('aria-expanded','false')}
 $('country-trigger').addEventListener('click',()=>{const isOpen=!$('country-menu').hidden;$('country-menu').hidden=isOpen;$('country-trigger').setAttribute('aria-expanded',!isOpen)});
 $('country-clear').addEventListener('click',()=>{state.countries=[];render()});$('country-options').addEventListener('change',()=>{state.countries=[...document.querySelectorAll('#country-options input:checked')].map(x=>x.value);render()});
  document.addEventListener('click',e=>{if(!e.target.closest('.country-wrap'))closeCountry();const quick=e.target.closest('[data-range]');if(quick)setRange(quick.dataset.range);const tab=e.target.closest('[data-tab]');if(tab){state.tab=tab.dataset.tab;render()}const im=e.target.closest('[data-image]');if(im){const p=DATA[Number(im.dataset.image)];$('dialog-title').textContent=p.name;$('dialog-image').src=p.image;$('dialog-image').alt=p.name+'官方玩法截图';$('image-dialog').showModal()}const note=e.target.closest('[data-note]');if(note){const block=$('note-'+note.dataset.note);block.hidden=!block.hidden;note.setAttribute('aria-expanded',!block.hidden);note.textContent=block.hidden?'记录说明':'收起说明'}});
-$('apply-range').addEventListener('click',()=>{const f=$('date-from').value,t=$('date-to').value;let error='';if(!validDate(f)||!validDate(t))error='请选择完整的开始和结束日期。';else if(f>t)error='开始日期不能晚于结束日期。';else if(t>AS_OF)error='预览数据日期截至2026年12月12日，请选择此前日期。';$('date-error').textContent=error;$('date-error').hidden=!error;if(error)return;state.from=f;state.to=t;state.range='custom';render()});
+$('apply-range').addEventListener('click',()=>{const f=$('date-from').value,t=$('date-to').value;let error='';if(!validDate(f)||!validDate(t))error='请选择完整的开始和结束日期。';else if(f>t)error='开始日期不能晚于结束日期。';else if(t>AS_OF)error='结束日期不能晚于北京时间今天。';$('date-error').textContent=error;$('date-error').hidden=!error;if(error)return;state.from=f;state.to=t;state.range='custom';render()});
 $('genre').addEventListener('change',e=>{state.genre=e.target.value;render()});$('platform').addEventListener('change',e=>{state.platform=e.target.value;render()});$('search-form').addEventListener('submit',e=>{e.preventDefault();state.query=$('search').value.trim();render()});$('puzzle-first').addEventListener('change',e=>{state.puzzleFirst=e.target.checked;render()});$('reset').addEventListener('click',reset);$('show-history').addEventListener('click',()=>{reset();setRange('7')});$('close-dialog').addEventListener('click',()=>$('image-dialog').close());$('image-dialog').addEventListener('click',e=>{if(e.target===$('image-dialog'))$('image-dialog').close()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCountry()});urlState();$('search').value=state.query;render();
 </script></body></html>

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T07:10:39.551Z",
+  "snapshotHash": "5cb059f9b51275e44bc126ed10cfc6448b1486e03723306d03bf16bdc9fbffae",
+  "totalEvents": 17,
+  "totalGames": 17,
+  "indexFiles": [
+    {
+      "file": "catalog-index-2026-48d7c6f0540996fb.json",
+      "sha256": "48d7c6f0540996fb9c13fa37b328d3cfcd9c7004fdafc2d893b2711835f5949f",
+      "count": 17,
+      "minDate": "2026-12-05",
+      "maxDate": "2026-12-11"
+    }
+  ],
+  "chunks": [
+    {
+      "file": "catalog-chunk-2026-12-5cb059f9b51275e4.json",
+      "sha256": "5cb059f9b51275e44bc126ed10cfc6448b1486e03723306d03bf16bdc9fbffae",
+      "count": 17
+    }
+  ],
+  "source": "durable_database_snapshot",
+  "scanStatus": "paused",
+  "historicalImport": true
+}

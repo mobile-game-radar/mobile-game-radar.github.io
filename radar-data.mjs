@@ -1,0 +1,9 @@
+// Public read-only data. No database credential or tracking-site call belongs here.
+export class SnapshotCatalog {
+ constructor(baseURL=new URL('.',location.href),fetcher=fetch){this.baseURL=baseURL;this.fetcher=fetcher;this.cache=new Map();this.manifest=null}
+ async read(file,expectedHash){if(!/^catalog-[a-zA-Z0-9_.-]+\.json$/.test(file)||file.includes('..'))throw Error('数据文件路径无效');const response=await this.fetcher(new URL(file,this.baseURL),{cache:file==='catalog-manifest.json'?'no-cache':'force-cache'});if(!response.ok)throw Error('历史数据暂时无法读取（HTTP '+response.status+'）');const raw=await response.text();if(expectedHash){const h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw)))].map(v=>v.toString(16).padStart(2,'0')).join('');if(h!==expectedHash)throw Error('数据版本校验失败，请稍后刷新')}return JSON.parse(raw)}
+ async init(){if(!this.manifest){const m=await this.read('catalog-manifest.json');if(m.schemaVersion!==1||!Array.isArray(m.indexFiles)||!Array.isArray(m.chunks))throw Error('不支持的数据版本');this.manifest=m}return this.manifest}
+ cached(file,h){if(!this.cache.has(file))this.cache.set(file,this.read(file,h).catch(e=>{this.cache.delete(file);throw e}));return this.cache.get(file)}
+ async index({query='',from,to}){const m=await this.init(),wanted=m.indexFiles.filter(d=>query||(!from||d.maxDate>=from)&&(!to||d.minDate<=to));return (await Promise.all(wanted.map(d=>this.cached(d.file,d.sha256)))).flat()}
+ async details(items){const m=await this.init(),files=[...new Set(items.map(p=>p.chunk))];const data=(await Promise.all(files.map(file=>{const d=m.chunks.find(d=>d.file===file);if(!d)throw Error('数据索引与内容版本不一致');return this.cached(file,d.sha256)}))).flat();const byId=new Map(data.map(p=>[p.eventId,p]));return items.map(p=>{if(!byId.has(p.eventId))throw Error('历史记录缺失');return byId.get(p.eventId)})}
+}
